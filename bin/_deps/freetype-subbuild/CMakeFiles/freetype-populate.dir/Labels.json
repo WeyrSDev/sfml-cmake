@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/freetype-populate"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/d3175072c4bebf24c6e584df49390009/freetype-populate.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/c93483f4fe65811b88f112bde79edbf7/freetype-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/freetype-subbuild/CMakeFiles/85f1d2c8a40e5650d5e62967c4ec72ae/freetype-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"freetype-populate"
+		],
+		"name" : "freetype-populate"
+	}
+}

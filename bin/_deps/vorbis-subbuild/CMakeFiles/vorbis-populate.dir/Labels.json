@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/3e90ec800e160adeb868a687074fb387/vorbis-populate.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/01e534864dfb004bbc4995eb143755aa/vorbis-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vorbis-populate"
+		],
+		"name" : "vorbis-populate"
+	}
+}

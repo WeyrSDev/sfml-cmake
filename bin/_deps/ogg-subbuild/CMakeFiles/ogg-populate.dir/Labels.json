@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/ogg-populate"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/dd0fc6d2d3527f1726101e42fe3f5ea7/ogg-populate.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/aba49e8795688d17a37ef6c3245fb485/ogg-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/ogg-subbuild/CMakeFiles/c82390ed604eff123d0dc941ba932e20/ogg-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ogg-populate"
+		],
+		"name" : "ogg-populate"
+	}
+}

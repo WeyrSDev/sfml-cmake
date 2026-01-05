@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\f4366621b636d5e662b7054ae1ab8ebd\sfml-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\398740ac784b84b138978b2483e6b82d\sfml-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\665fadae161ff5e05e7a7785fb4344df\sfml-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\sfml-subbuild\CMakeFiles\sfml-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E60EA90C-742D-3C5E-9591-8C31E4657849}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

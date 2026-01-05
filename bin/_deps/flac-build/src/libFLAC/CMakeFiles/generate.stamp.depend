@@ -1,0 +1,6 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-src/cmake/CheckA64NEON.cmake
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-src/cmake/CheckCPUArch.c.in
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-src/cmake/CheckCPUArch.cmake
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-src/src/libFLAC/CMakeLists.txt

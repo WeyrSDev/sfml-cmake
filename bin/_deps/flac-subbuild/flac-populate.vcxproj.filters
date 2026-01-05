@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\f32683ae0d0ef3d7f993602727720d84\flac-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\c4a727da9f2ce9fbad33201989def6c3\flac-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\54a0a3880afe21a4da36d85a3876f512\flac-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\flac-subbuild\CMakeFiles\flac-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BD512A8F-88C6-3B12-8C3B-FABC7C60B2EB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

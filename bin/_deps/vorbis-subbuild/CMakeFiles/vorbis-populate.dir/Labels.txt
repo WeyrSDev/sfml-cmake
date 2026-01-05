@@ -1,0 +1,14 @@
+# Target labels
+ vorbis-populate
+# Source files and their labels
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/3e90ec800e160adeb868a687074fb387/vorbis-populate.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/01e534864dfb004bbc4995eb143755aa/vorbis-populate-complete.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-build.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-configure.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-download.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-install.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-mkdir.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-patch.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-test.rule
+C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/vorbis-subbuild/CMakeFiles/446db70d910df4d83afbec788808e087/vorbis-populate-update.rule

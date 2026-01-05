@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\85f1d2c8a40e5650d5e62967c4ec72ae\freetype-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\c93483f4fe65811b88f112bde79edbf7\freetype-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\d3175072c4bebf24c6e584df49390009\freetype-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\freetype-subbuild\CMakeFiles\freetype-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F7E555FD-DFBD-3CEC-BF3B-2FE2BC3242C9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

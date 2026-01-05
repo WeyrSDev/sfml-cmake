@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/flac-populate"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/54a0a3880afe21a4da36d85a3876f512/flac-populate.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/c4a727da9f2ce9fbad33201989def6c3/flac-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/flac-subbuild/CMakeFiles/f32683ae0d0ef3d7f993602727720d84/flac-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"flac-populate"
+		],
+		"name" : "flac-populate"
+	}
+}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\User\Documents\GitHub\sfml-cmake\bin\_deps\ogg-subbuild\CMakeFiles\dd0fc6d2d3527f1726101e42fe3f5ea7\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8484C064-2788-3D8E-994D-AC5A508FA013}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

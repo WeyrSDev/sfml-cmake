@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/665fadae161ff5e05e7a7785fb4344df/sfml-populate.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/398740ac784b84b138978b2483e6b82d/sfml-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/User/Documents/GitHub/sfml-cmake/bin/_deps/sfml-subbuild/CMakeFiles/f4366621b636d5e662b7054ae1ab8ebd/sfml-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sfml-populate"
+		],
+		"name" : "sfml-populate"
+	}
+}
